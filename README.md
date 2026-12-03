@@ -25,6 +25,13 @@ Servers are picked from a list (servers the bot is in where you are the owner or
 
 `/backup` and `/backup-restore` also have optional switches: `emojis`, `stickers` and `settings` (all on by default).
 
+### Keeping things from the erase
+Before confirming, press **Keep some things…** to protect channels or roles in the target server from being erased. The bot shows dropdowns of the target server's channels and roles (with pages for big servers). Anything you pick is left completely untouched.
+
+This is useful for a channel that has a **webhook**: webhooks belong to their channel, so keeping the channel keeps the webhook and its URL working. If you pick nothing, everything is erased as usual.
+
+Good to know: if a kept channel's category is erased, the channel ends up outside any category (keep the category too to avoid that), and a kept item can end up next to a copied one with the same name.
+
 ### Progress and results
 The bot sends one progress message to your DMs and edits it as each step finishes (roles, channels, settings, emojis, stickers). When it's done you get a separate message with a summary and a list of anything that couldn't be copied. Keep your DMs open.
 
@@ -49,7 +56,7 @@ The invite link above gives the bot **Administrator**, which is the simplest opt
 
 ## ⚠️ Important
 
-- The target server is **permanently erased** (channels, roles, emojis, stickers) before anything is copied. There's always a confirmation first that shows exactly what will be deleted.
+- The target server is **permanently erased** (channels, roles, emojis, stickers) before anything is copied. There's always a confirmation first that shows exactly what will be deleted and what you chose to keep.
 - The source server is never changed.
 - Stage, forum and announcement channels need **Community** enabled on the target. The bot tries to enable it automatically when the source had it. If it can't, announcement channels become normal text channels and stage/forum channels are skipped.
 - Emoji, sticker, banner and splash limits depend on the target server's boost level.
