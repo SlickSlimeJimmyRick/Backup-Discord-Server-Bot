@@ -25,7 +25,7 @@ You may not use the Bot for:
 
 ## 4. Data loss warning
 
-- `/backup` and `/backup-restore` **permanently erase** the target server's channels, roles, and (when selected) emojis and stickers before copying. This cannot be undone.
+- `/backup` and `/backup-restore` **permanently erase** the target server's channels, roles, and (when selected) emojis and stickers before copying, except for anything you explicitly choose to keep. This cannot be undone.
 - You are responsible for choosing the correct target server and for confirming the action. The Bot asks for confirmation and shows what will be deleted, but the final decision is yours.
 - Some items may fail to copy (for example because of Discord limits or missing permissions). The Bot reports these where it can, but it does not guarantee that a copy is complete.
 
